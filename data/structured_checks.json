@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "flex": 1200,
+    "mandatory_flex": 1200,
+    "pair": 1200,
+    "bipartite": 1200,
+    "bounded_cell": 1200,
+    "nested": 1200
+  },
+  "feasible": {
+    "flex": 580,
+    "mandatory_flex": 580,
+    "pair": 421,
+    "bipartite": 422,
+    "bounded_cell": 410,
+    "nested": 420
+  },
+  "scale": [
+    {
+      "n": 128,
+      "cells": 128,
+      "incidences": 128,
+      "seconds": 0.0006495999987237155
+    },
+    {
+      "n": 512,
+      "cells": 512,
+      "incidences": 512,
+      "seconds": 0.005338499991921708
+    },
+    {
+      "n": 2048,
+      "cells": 2048,
+      "incidences": 2048,
+      "seconds": 0.07842989999335259
+    },
+    {
+      "n": 8192,
+      "cells": 8192,
+      "incidences": 8192,
+      "seconds": 1.1289053000073181
+    }
+  ],
+  "examples": [
+    {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "p": 1,
+      "mandatory": false,
+      "flexible": true
+    },
+    {
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "p": 2,
+      "mandatory": true,
+      "flexible": true
+    }
+  ]
+}

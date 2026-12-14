@@ -1,0 +1,44 @@
+{
+  "optional_checks": 1600,
+  "mandatory_before_completion_checks": 1600,
+  "mandatory_feasible": 642,
+  "optional_only": 135,
+  "scale": [
+    {
+      "n": 128,
+      "cells": 128,
+      "incidences": 128,
+      "seconds": 0.0002545000024838373
+    },
+    {
+      "n": 512,
+      "cells": 512,
+      "incidences": 512,
+      "seconds": 0.0010282000002916902
+    },
+    {
+      "n": 2048,
+      "cells": 2048,
+      "incidences": 2048,
+      "seconds": 0.004972499998984858
+    },
+    {
+      "n": 8192,
+      "cells": 8192,
+      "incidences": 8192,
+      "seconds": 0.020382400005473755
+    },
+    {
+      "n": 32768,
+      "cells": 32768,
+      "incidences": 32768,
+      "seconds": 0.08845709999150131
+    },
+    {
+      "n": 131072,
+      "cells": 131072,
+      "incidences": 131072,
+      "seconds": 0.49479159999464173
+    }
+  ]
+}
