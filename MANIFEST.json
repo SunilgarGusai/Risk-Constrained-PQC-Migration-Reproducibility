@@ -5,7 +5,9 @@
   "data/structured_checks.json": "e9e887c6743863d3206f9ff81c21855dba9ac7068fe5bd384b27f3e47c096c43",
   "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
   "fast_sweep.py": "67f7e020511f1609720fe38a4695e773964b4a922477f9a961af8aeed62b3fd2",
-  "README.md": "baaebe6e2504a296aca56d59cace0b4e49cf9f33dbafde0d271ca81b8bcefc50",
+  "README.md": "9e16f846cbe474b014d0ca66280b2926472f08b1109bea6d025fedbd93bdfaea",
   "reproduce.py": "d1dc71223c628f956a4e0c4b5a5562a0f14abf37fdf51885ce1397879f954178",
+  "reproducibility/exact-mathematical-checks.zip": "bd8facd8eaf53b2909c2210ee22ef107dafe4a830930f47fc06e97aac15eb53a",
+  "reproducibility/matched-migration-benchmarks.zip": "8be4f2a4534daedc63d5eb098e9af491671f35450cf095a3893da64cb8dd59bc",
   "requirements.txt": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
 }
